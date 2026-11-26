@@ -1,20 +1,20 @@
 # Game Review
 
-A Django web application for writing and reading game reviews, with authentication powered by Supabase. Not just game any type of topic from IT, and user can up vote or down vote the post and leave comments.
+A Django web application for writing and reading game reviews, with authentication powered by Supabase. Not just games: users can also post about other topics such as IT, up vote or down vote posts, and leave comments.
 
 ![screenshot mock-up test](./assets/images/mock-up-test.png)
 
 ## Table of Contents
 1. [Project Overview](#project-overview)
 2. [UX Design](#ux-design)
-4. [Features](#features)
-5. [Technologies Used](#technologies-used)
+3. [Features](#features)
+4. [Technologies Used](#technologies-used)
+5. [Tech Stack](#tech-stack)
 6. [Testing](#testing)
-7. [Tech Stack](#tech-Stack)
-9. [Setup](#setup)
-10. [Project Structure](#project-structure)
-11. [Deployment](#deployment)
-12. [Credits](#credits)
+7. [Setup](#setup)
+8. [Project Structure](#project-structure)
+9. [Deployment](#deployment)
+10. [Credits](#credits)
 
 ## Project Overview
 
@@ -55,7 +55,7 @@ Navbar as can be seen on the left is the logo, in the middle user can search wha
 
 ![navbar screenshot](./assets/images/navbar.png)
 
-Landing page is where the post page where user immidietly see the latest post, at very top there is a search bar for user to input what they like and post including pictures.
+Landing page is where the post page where user immediately see the latest post, at very top there is a search bar for user to input what they like and post including pictures.
 
 ![Landing page screenshot](./assets/images/landing-page.png)
 
@@ -71,7 +71,7 @@ This is the profile page, user can see the username and their posts. If user wis
 
 ![profile page screenshot](./assets/images/profile-page.png)
 
-This edit profile mode, user can input new username, view email, add information about them self if they want to, and delete their account.
+This edit profile mode, user can input new username, view email, add information about themselves if they want to, and delete their account.
 
 ![profile edit page screenshot](./assets/images/edit-profile.png)
 
@@ -109,7 +109,7 @@ After an action the user sees a message at the top of the page. It is green for 
 
 - HTML5
 - JavaScript
-- Python 3.8
+- Python 3
 
 ## Tech Stack
 
@@ -127,38 +127,38 @@ After an action the user sees a message at the top of the page. It is green for 
 | TC01     | Load homepage                | Page loads successfully        | Page loads correctly           | Pass |
 | TC02     | Submit review                | Review is saved                | Review saved in database       | Pass |
 | TC03     | Invalid input (empty form)   | Show error message             | Error message displayed        | Pass |
-| TC04     | Open deployed link           | Website loads                  | Failed in mock-up environment  | Limited |
+| TC04     | Open deployed link           | Website loads                  | Website loads                  | Pass |
 | TC05     | Upload picture               | Profile updated                | Profile updated                | Pass |
 | TC06     | Login (Invalid user)         | User cannot login              | User cannot login              | Pass |
 | TC07     | Login (Valid user)           | User login                     | User login                     | Pass |
-| TC08     | Register new user            | User recieved an email confirmation then login | User recieved an email confirmation then login | Pass |
+| TC08     | Register new user            | User received an email confirmation then login | User received an email confirmation then login | Pass |
 | TC09     | Update username              | New username appeared          | New username appeared          | Pass |
-| TC09     | User deleting account        | Account deleted                | Account deleted                | Pass |
-| TC010    | Upload profile picture       | Profile picture updated        | Profile picture updated        | Pass |
-| TC11     | Author opens Edit on own post | Form is filled in with current title, content and image; heading "Edit your post" | | |
-| TC12     | Author saves edited post     | Post page shows new content and green "Your post was updated." | | |
-| TC13     | Author saves post with empty content | Form shows "Content is required." and post is unchanged | | |
-| TC14     | Author removes image while editing and saves | Post no longer shows the image | | |
-| TC15     | Another user opens `/edit/<post id>/` directly | Redirected to post with red "You can only edit/delete your own posts." | | |
-| TC16     | Author clicks Delete on own post | Confirmation page with Cancel and red "Yes, delete" | | |
-| TC17     | Author clicks Cancel on the confirmation page | Back on the post, nothing deleted | | |
-| TC18     | Author clicks "Yes, delete"  | Feed shows green "Your post was deleted." and post is gone | | |
-| TC19     | Another user opens `/delete/<post id>/` directly | Redirected to post with red error, post not deleted | | |
-| TC20     | Edit/Delete buttons on another user's post or comment | Buttons are not shown | | |
-| TC21     | Author edits own comment     | Comment form is filled in; after saving, green "Your comment was updated." | | |
-| TC22     | Author saves an empty comment | Error "Your comment can't be empty." and comment is unchanged | | |
-| TC23     | Author deletes a comment that has replies | Green "Your comment was deleted."; comment and all its replies are gone | | |
-| TC24     | Author edits/deletes own reply and sub-reply | Works the same as a top-level comment | | |
-| TC25     | Post an empty comment        | Red "Your comment can't be empty." | | |
-| TC26     | Logged-out user opens a post | "Log in or create an account to join the conversation" box instead of comment form | | |
-| TC27     | Logged-out user tries to create a post in the feed | "You need to be logged in to create a post" with Log in / create account links | | |
-| TC28     | Logged-out user opens `/create/` | Login page with blue "Please log in first to do that." | | |
-| TC29     | Close a message with the ✕ button | Message disappears | | |
-| TC30     | Open `/edit/<random id>/` for a post that doesn't exist | 404 page | | |
+| TC10     | User deleting account        | Account deleted                | Account deleted                | Pass |
+| TC11     | Upload profile picture       | Profile picture updated        | Profile picture updated        | Pass |
+| TC12     | Author opens Edit on own post | Form is filled in with current title, content and image; heading "Edit your post" | | |
+| TC13     | Author saves edited post     | Post page shows new content and green "Your post was updated." | | |
+| TC14     | Author saves post with empty content | Form shows "Content is required." and post is unchanged | | |
+| TC15     | Author removes image while editing and saves | Post no longer shows the image | | |
+| TC16     | Another user opens `/edit/<post id>/` directly | Redirected to post with red "You can only edit/delete your own posts." | | |
+| TC17     | Author clicks Delete on own post | Confirmation page with Cancel and red "Yes, delete" | | |
+| TC18     | Author clicks Cancel on the confirmation page | Back on the post, nothing deleted | | |
+| TC19     | Author clicks "Yes, delete"  | Feed shows green "Your post was deleted." and post is gone | | |
+| TC20     | Another user opens `/delete/<post id>/` directly | Redirected to post with red error, post not deleted | | |
+| TC21     | Edit/Delete buttons on another user's post or comment | Buttons are not shown | | |
+| TC22     | Author edits own comment     | Comment form is filled in; after saving, green "Your comment was updated." | | |
+| TC23     | Author saves an empty comment | Error "Your comment can't be empty." and comment is unchanged | | |
+| TC24     | Author deletes a comment that has replies | Green "Your comment was deleted."; comment and all its replies are gone | | |
+| TC25     | Author edits/deletes own reply and sub-reply | Works the same as a top-level comment | | |
+| TC26     | Post an empty comment        | Red "Your comment can't be empty." | | |
+| TC27     | Logged-out user opens a post | "Log in or create an account to join the conversation" box instead of comment form | | |
+| TC28     | Logged-out user tries to create a post in the feed | "You need to be logged in to create a post" with Log in / create account links | | |
+| TC29     | Logged-out user opens `/create/` | Login page with blue "Please log in first to do that." | | |
+| TC30     | Close a message with the ✕ button | Message disappears | | |
+| TC31     | Open `/edit/<random id>/` for a post that doesn't exist | 404 page | | |
 
 - All core features are working as expected.
 - The deployed application runs successfully on Render.
-- Note: The deployed link may not load in certain environments due to external access restrictions or because the render stop running the link.
+- Note: the site is hosted on Render's free plan, which puts it to sleep after about 15 minutes without visitors. The first visit after that can take up to a minute while it starts up again.
 
 ### Automated Tests
 
@@ -167,7 +167,7 @@ The automated tests are in `news/tests.py`. They replace Supabase with a small f
 Run them with:
 
 ```bash
-python manage.py test news
+python manage.py test
 ```
 
 They check that:
@@ -193,17 +193,20 @@ Result: 40 tests, all passing.
 - **Comment errors showed raw JSON.** For example, posting an empty comment showed `{"error": "Content is required"}`. They now show a normal message on the post page.
 - **Creating a post while logged out showed "An error occurred while posting."** The page now explains that you need to log in and links to the login page.
 - **JavaScript error on every page.** The user-menu script in `base.html` looked for elements that don't exist. It now checks for them first.
+- **Deployed site showed "Server Error (500)" on every page.** The Supabase environment variables were missing on Render, and the Supabase project had been paused. The variables are now set and the project restored. Errors are now also printed to the Render logs, because Django hides them when `DEBUG` is off.
+- **Static file setting was ignored.** Django 6 no longer reads `STATICFILES_STORAGE`, so it was moved to the `STORAGES` setting.
+- **`/favicon.ico` redirected to the wrong place.** It now redirects to `/static/favicon.ico`.
 
 ### Unfixed bugs
 
-- There is a bug where render decided to shut down the link that is deployed.
+- No known bugs. Because of Render's free plan, the first visit after a quiet period is slow (see the note under Test Results).
 
 ## Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/TimothyYW/game-review.git
+git clone https://github.com/StarslashStorm/game-review.git
 cd game-review
 ```
 
@@ -226,15 +229,14 @@ pip install -r requirements.txt
 Create a `.env` file in the root directory:
 
 ```env
-SUPABASE_URL=
+SECRET_KEY=any-long-random-string
+SUPABASE_URL=https://[PROJECT_REF].supabase.co
 SUPABASE_KEY=
-SUPABASE_SERVICE_KEY=
 
 # For Django ORM (standard Postgres connection)
 DATABASE_URL="postgresql://postgres:[PASSWORD]@db.[PROJECT_REF].supabase.co:5432/postgres"
 
-ALLOWED_HOSTS=
-DEBUG='True'
+DEBUG=True
 ```
 
 > Get these values from your Supabase project: **Settings → API** and **Settings → Database**.
@@ -305,7 +307,7 @@ Set the following:
 
 | Setting | Value |
 |---|---|
-| Build Command | `./build.sh` |
+| Build Command | `bash build.sh` |
 | Start Command | `gunicorn core.wsgi:application` |
 
 ### 4. Environment Variables
@@ -313,13 +315,13 @@ Set the following:
 In the Render dashboard, scroll to **Advanced** and add the following environment variables:
 
 ```
+SECRET_KEY=
 SUPABASE_URL=
 SUPABASE_KEY=
-SUPABASE_SERVICE_KEY=
 DATABASE_URL=
-ALLOWED_HOSTS=
-DEBUG=False
 ```
+
+Do not set `DEBUG` on Render (it is off unless set to `True`). Enter the values without quotes.
 
 Click **Deploy**.
 
@@ -329,5 +331,5 @@ Click **Deploy**.
   https://techsini.com/multi-mockup/index.php
 - Mock-up test solver:
   https://techsini.com/unable-to-generate-mockup-of-your-website-here-is-the-quick-fix/
-- Phto use in post is open source.
-- The idea pprojcet come and inspired from Code Institute.
+- Photos used in posts are open source.
+- The project idea was inspired by Code Institute.
